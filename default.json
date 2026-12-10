@@ -86,6 +86,14 @@
       "internalChecksFilter": "strict"
     },
     {
+      "description": "Wait 7 days before proposing a crates.io release.",
+      "matchDatasources": [
+        "crate"
+      ],
+      "minimumReleaseAge": "7 days",
+      "internalChecksFilter": "strict"
+    },
+    {
       "description": "Wait 5 days before proposing an image or a GitHub release (actions included), wherever the source gives release timestamps. A source without them never passes: turn the cooldown off for it in the repository.",
       "matchDatasources": [
         "docker",

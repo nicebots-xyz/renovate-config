@@ -42,6 +42,7 @@ Renovate waits before proposing a release, so malware scanners can flag it and a
 | --- | --- |
 | npm | 7 days |
 | PyPI | 7 days |
+| crates.io | 7 days |
 | Docker images, GitHub releases and tags (actions included) | 5 days |
 
 Lock file maintenance isn't covered, so pair it with the package manager's own cooldown where it has one, with the
