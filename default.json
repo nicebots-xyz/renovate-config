@@ -86,7 +86,7 @@
       "internalChecksFilter": "strict"
     },
     {
-      "description": "Wait 7 days before proposing a crates.io release, so malware scanners can flag it and a yanked release never lands. strict: no branch is created until the age is met.",
+      "description": "Wait 7 days before proposing a crates.io release.",
       "matchDatasources": [
         "crate"
       ],
